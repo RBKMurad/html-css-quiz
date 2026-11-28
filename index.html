@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML & CSS Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div>
+        <h1><span class="dot"></span>HTML &amp; CSS Quiz</h1>
+        <p class="subtitle">Test your HTML and CSS knowledge</p>
+      </div>
+      <div class="score">Score <strong id="score">0</strong></div>
+    </header>
+
+    <section class="progress-area">
+      <div class="progress-text">
+        <span>Question <strong id="current">1</strong> of <span id="total">30</span></span>
+        <span id="percent">3%</span>
+      </div>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+    </section>
+
+    <section id="quiz" class="quiz">
+      <p class="question-label" id="question-label">QUESTION 01</p>
+      <h2 id="question">Loading...</h2>
+      <div id="options" class="options"></div>
+    </section>
+
+    <footer class="card-footer">
+      <span id="hint">Select an answer to continue</span>
+      <button id="next" class="next" hidden>Next &rarr;</button>
+      <span id="counter">1 / 30</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
